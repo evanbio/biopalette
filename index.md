@@ -100,7 +100,7 @@ image-inspired palettes. **[Tessera](https://folio.evanzhou.org/tessera)**
 documents their source images, example data, and reproducible R figure
 recipes. **[Palette Lab](https://folio.evanzhou.org/apps/palette-lab)** keeps
 the data and graphical structure fixed while comparing palette behavior across
-17 graphical contexts.
+a range of graphical contexts.
 
 <p align="center">
   <img src="man/figures/showcase/showcase-lab-overview.webp"
