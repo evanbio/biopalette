@@ -111,7 +111,7 @@ remotes::install_github("evanbio/biopalette")
 **[Tessera](https://folio.evanzhou.org/tessera)**
 记录色板的来源图像、示例数据和可复现的 R 作图配方；**[Palette
 Lab](https://folio.evanzhou.org/apps/palette-lab)** 固定数据和图形结构，
-在 17 类图形场景中比较色板的实际表现。下面的总览和图形均来自 Palette Lab
+在多种图形场景中比较色板的实际表现。下面的总览和图形均来自 Palette Lab
 的真实渲染；Tessera 链接提供对应的图形配方和数据背景。
 
 ![Palette Lab
