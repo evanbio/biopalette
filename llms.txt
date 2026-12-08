@@ -84,6 +84,7 @@ scale_fill_biopalette_gradient("mitonuclear_blue")
 | `ppi_obligate` | Qualitative | 4 | Four members of one assembled complex or system | Obligate protein interactions — blue-violet, purple, green, and yellow |
 | `ppi_nonspecific` | Qualitative | 2 | Two interaction partners, conditions, or cohorts | Non-specific protein interactions — purple and green |
 | `ppi_transient` | Diverging | 5 | Centered interaction scores and signed effects | Transient protein interactions — red through neutral to blue |
+| `kinetochore` | Qualitative | 5 | Five groups with one warm accent | David S. Goodsell’s *Kinetochore* watercolor (2024) |
 
 ## Function Areas
 

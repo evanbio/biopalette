@@ -36,23 +36,24 @@ list_palettes()[c("name", "type", "n_color")]
 #> 11           three_body qualitative       3
 #> 12        lipid_budding qualitative       4
 #> 13         ppi_obligate qualitative       4
-#> 14        lactate_steps qualitative       5
-#> 15        walter_white2 qualitative       5
-#> 16           tam_pastel qualitative       6
-#> 17          bcell_atlas qualitative       7
-#> 18     cytokine_sensors qualitative       7
-#> 19       immune_circuit qualitative       8
-#> 20        cancer_mosaic qualitative      15
-#> 21       bcell_clusters qualitative      20
-#> 22                babel qualitative      21
-#> 23   lipid_budding_blue  sequential       5
-#> 24 lipid_budding_indigo  sequential       5
-#> 25 lipid_budding_orange  sequential       5
-#> 26   lipid_budding_rose  sequential       5
-#> 27     mitonuclear_blue  sequential       6
-#> 28   mitonuclear_orange  sequential       6
-#> 29 immune_circuit_green  sequential       7
-#> 30   immune_circuit_red  sequential       7
+#> 14          kinetochore qualitative       5
+#> 15        lactate_steps qualitative       5
+#> 16        walter_white2 qualitative       5
+#> 17           tam_pastel qualitative       6
+#> 18          bcell_atlas qualitative       7
+#> 19     cytokine_sensors qualitative       7
+#> 20       immune_circuit qualitative       8
+#> 21        cancer_mosaic qualitative      15
+#> 22       bcell_clusters qualitative      20
+#> 23                babel qualitative      21
+#> 24   lipid_budding_blue  sequential       5
+#> 25 lipid_budding_indigo  sequential       5
+#> 26 lipid_budding_orange  sequential       5
+#> 27   lipid_budding_rose  sequential       5
+#> 28     mitonuclear_blue  sequential       6
+#> 29   mitonuclear_orange  sequential       6
+#> 30 immune_circuit_green  sequential       7
+#> 31   immune_circuit_red  sequential       7
 ```
 
 Filter by type when the visual role is already known:

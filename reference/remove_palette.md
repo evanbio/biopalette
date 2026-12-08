@@ -39,7 +39,7 @@ create_palette(
   c("#E64B35", "#4DBBD5", "#00A087"),
   palettes_dir = temp_dir
 )
-#> ✔ Palette saved: /tmp/Rtmpn28PhX/biopalette-palettes-19376e4d7ae7/qualitative/example_palette.json
+#> ✔ Palette saved: /tmp/Rtmpl2Cyev/biopalette-palettes-1d209100aeb/qualitative/example_palette.json
 
 remove_palette("example_palette", palettes_dir = temp_dir)
 #> ✔ Removed "example_palette" from qualitative

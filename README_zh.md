@@ -101,6 +101,7 @@ remotes::install_github("evanbio/biopalette")
 | [`ppi_obligate`](https://github.com/evanbio/biopalette/tree/main/palettes/ppi_obligate) | 定性 | 4 | 同一复合体或系统的四个成员 | 专性蛋白互作 — 蓝紫、紫、绿与黄 |
 | [`ppi_nonspecific`](https://github.com/evanbio/biopalette/tree/main/palettes/ppi_nonspecific) | 定性 | 2 | 两个互作对象、条件或队列 | 非特异性蛋白互作 — 紫与绿 |
 | [`ppi_transient`](https://github.com/evanbio/biopalette/tree/main/palettes/ppi_transient) | 发散 | 5 | 中心化互作分数与带符号效应 | 瞬时蛋白互作 — 红经中点至蓝 |
+| [`kinetochore`](https://github.com/evanbio/biopalette/tree/main/palettes/kinetochore) | 定性 | 5 | 带一个暖色强调的五组比较 | David S. Goodsell 的水彩《Kinetochore》（2024） |
 
 ------------------------------------------------------------------------
 
