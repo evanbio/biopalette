@@ -100,6 +100,7 @@ Each name links to its source page — source image, color table, and intended u
 | [`ppi_obligate`](https://github.com/evanbio/biopalette/tree/main/palettes/ppi_obligate) | Qualitative | 4 | Four members of one assembled complex or system | Obligate protein interactions — blue-violet, purple, green, and yellow |
 | [`ppi_nonspecific`](https://github.com/evanbio/biopalette/tree/main/palettes/ppi_nonspecific) | Qualitative | 2 | Two interaction partners, conditions, or cohorts | Non-specific protein interactions — purple and green |
 | [`ppi_transient`](https://github.com/evanbio/biopalette/tree/main/palettes/ppi_transient) | Diverging | 5 | Centered interaction scores and signed effects | Transient protein interactions — red through neutral to blue |
+| [`kinetochore`](https://github.com/evanbio/biopalette/tree/main/palettes/kinetochore) | Qualitative | 5 | Five groups with one warm accent | David S. Goodsell’s *Kinetochore* watercolor (2024) |
 
 ---
 

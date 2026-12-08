@@ -62,6 +62,7 @@ visual page in the companion Tessera collection.
 | `mitonuclear_orange` | Sequential | 6 | Mito-nuclear communication in aging, TIBS (2022) | [Source record](https://github.com/evanbio/biopalette/tree/main/palettes/mitonuclear_orange) · [Tessera](https://folio.evanzhou.org/tessera/palettes/mitonuclear_orange) |
 | `walter_white` | Diverging | 5 | *Breaking Bad* pilot poster | [Source record](https://github.com/evanbio/biopalette/tree/main/palettes/walter_white) · [Tessera](https://folio.evanzhou.org/tessera/palettes/walter_white) |
 | `walter_white3` | Diverging | 5 | *Breaking Bad* pilot poster | [Source record](https://github.com/evanbio/biopalette/tree/main/palettes/walter_white3) · [Tessera](https://folio.evanzhou.org/tessera/palettes/walter_white3) |
+| `kinetochore` | Qualitative | 5 | David S. Goodsell’s *Kinetochore* watercolor (2024) | [Source record](https://github.com/evanbio/biopalette/tree/main/palettes/kinetochore) · [Tessera](https://folio.evanzhou.org/tessera/palettes/kinetochore) |
 
 ## Qualitative palettes
 
@@ -78,7 +79,7 @@ Choose the palette size to match the real number of groups:
 
 - `gene_red` and `heat_light` provide restrained two-group contrasts;
 - `three_body` provides three strongly separated colors;
-- `walter_white2`, `lactate_steps`, and `tam_pastel` cover common medium-sized
+- `walter_white2`, `lactate_steps`, `kinetochore`, and `tam_pastel` cover common medium-sized
   groupings;
 - `cancer_mosaic` and `babel` support unusually large categorical displays.
 
