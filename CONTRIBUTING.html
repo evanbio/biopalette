@@ -100,33 +100,57 @@
 
 <p>Thanks for your interest in contributing!</p>
 <div class="section level2">
-<h2 id="bug-reports">Bug reports<a class="anchor" aria-label="anchor" href="#bug-reports"></a></h2>
-<p>Open an <a href="https://github.com/evanbio/biopalette/issues" class="external-link">issue</a> with a minimal reproducible example:</p>
+<h2 id="suggest-a-palette">Suggest a palette<a class="anchor" aria-label="anchor" href="#suggest-a-palette"></a></h2>
+<p>Choose <strong>Palette suggestion</strong> when you <a href="https://github.com/evanbio/biopalette/issues/new/choose" class="external-link">open an issue</a>. Share a proposed name, the HEX colors in order, and a plot or comparison they would suit. An example plot, an inspiration link, or any limitations you have noticed are welcome. The issue is enough to start the discussion.</p>
+</div>
+<div class="section level2">
+<h2 id="submit-a-palette-pull-request">Submit a palette pull request<a class="anchor" aria-label="anchor" href="#submit-a-palette-pull-request"></a></h2>
+<ol style="list-style-type: decimal"><li><p>Fork the repository, clone your fork, and create a branch from <code>main</code>. Run the R commands below from the repository root. See <a href="#development-setup">Development setup</a> if this is your first checkout.</p></li>
+<li><p>Choose a unique <code>snake_case</code> name and the palette type that describes the data. Use <code>qualitative</code> for unordered groups, <code>sequential</code> for ordered values from low to high, or <code>diverging</code> for values around a meaningful midpoint. Put colors in the order you want them to appear. For a qualitative palette, <code>get_palette(name, n = ...)</code> takes the first <code>n</code> colors.</p></li>
+<li>
+<p>Generate the palette JSON and preview. Replace the example name, type, and colors with your own.</p>
 <div class="sourceCode" id="cb1"><pre class="downlit sourceCode r">
+<code class="sourceCode R"><span><span class="kw"><a href="https://rdrr.io/r/base/source.html" class="external-link">source</a></span><span class="op">(</span><span class="st">"palettes/_src/create.R"</span><span class="op">)</span></span>
+<span><span class="fu">create_palette_contribution</span><span class="op">(</span></span>
+<span>  name <span class="op">=</span> <span class="st">"example_cohort"</span>,</span>
+<span>  type <span class="op">=</span> <span class="st">"qualitative"</span>,</span>
+<span>  colors <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="st">"#315A72"</span>, <span class="st">"#D98D38"</span>, <span class="st">"#527F60"</span><span class="op">)</span></span>
+<span><span class="op">)</span></span></code></pre></div>
+<p>With these inputs, the script writes <code>inst/extdata/palettes/qualitative/example_cohort.json</code> and <code>palettes/example_cohort/preview.png</code>. If you revise the colors before submitting, edit the JSON in your branch, remove its preview, and run <code>source("palettes/_src/preview.R")</code> to regenerate it.</p>
+</li>
+<li>
+<p>Open the generated PNG and check the HEX colors and their order in R. Run the existing tests before submitting.</p>
+<div class="sourceCode" id="cb2"><pre class="downlit sourceCode r">
+<code class="sourceCode R"><span><span class="fu"><a href="reference/get_palette.html">get_palette</a></span><span class="op">(</span><span class="st">"example_cohort"</span>, palettes_dir <span class="op">=</span> <span class="st">"inst/extdata/palettes"</span><span class="op">)</span></span>
+<span><span class="fu">devtools</span><span class="fu">::</span><span class="fu">test</span><span class="op">(</span><span class="op">)</span></span></code></pre></div>
+</li>
+<li><p>Open a PR against <code>main</code> with the JSON and preview. Describe a concrete use for the palette and include an example plot if you have one. If there is a related issue, link it. The maintainers can help complete the curation page using the <a href="palettes/_TEMPLATE.html">palette template</a> during review. Review covers how well the colors work for the intended data and plot.</p></li>
+</ol></div>
+<div class="section level2">
+<h2 id="bug-reports">Bug reports<a class="anchor" aria-label="anchor" href="#bug-reports"></a></h2>
+<p>Open an <a href="https://github.com/evanbio/biopalette/issues" class="external-link">issue</a> with a minimal reproducible example, what you expected, and what happened. Include your R and package versions.</p>
+<div class="sourceCode" id="cb3"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu">reprex</span><span class="fu">::</span><span class="fu">reprex</span><span class="op">(</span><span class="op">)</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/utils/sessionInfo.html" class="external-link">sessionInfo</a></span><span class="op">(</span><span class="op">)</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/utils/packageDescription.html" class="external-link">packageVersion</a></span><span class="op">(</span><span class="st">"biopalette"</span><span class="op">)</span></span></code></pre></div>
 </div>
 <div class="section level2">
 <h2 id="feature-requests">Feature requests<a class="anchor" aria-label="anchor" href="#feature-requests"></a></h2>
-<p>Open an issue describing the use case and proposed API.</p>
+<p>Open an issue describing what you want to do and where the current package gets in the way. Include an example if you have one.</p>
 </div>
 <div class="section level2">
-<h2 id="pull-requests">Pull requests<a class="anchor" aria-label="anchor" href="#pull-requests"></a></h2>
-<ol style="list-style-type: decimal"><li>Fork the repo and create a feature branch from <code>main</code>
-</li>
-<li>Make your changes, add tests, update roxygen2 docs</li>
-<li>Run <code>devtools::check()</code> — 0 errors, 0 warnings expected</li>
-<li>Submit a PR against <code>main</code>
-</li>
+<h2 id="code-and-documentation-pull-requests">Code and documentation pull requests<a class="anchor" aria-label="anchor" href="#code-and-documentation-pull-requests"></a></h2>
+<ol style="list-style-type: decimal"><li>Fork the repository and create a branch from <code>main</code>.</li>
+<li>Make your changes, update affected documentation, and add tests for changed behavior where appropriate. If you edit roxygen2 comments, run <code>devtools::document()</code> and include the generated changes.</li>
+<li>Run <code>devtools::check()</code> and resolve any errors or warnings from your changes.</li>
+<li>Open a PR against <code>main</code> and summarize what changed and how you checked it.</li>
 </ol></div>
 <div class="section level2">
 <h2 id="development-setup">Development setup<a class="anchor" aria-label="anchor" href="#development-setup"></a></h2>
-<div class="sourceCode" id="cb2"><pre class="downlit sourceCode r">
-<code class="sourceCode R"><span><span class="fu">devtools</span><span class="fu">::</span><span class="fu">load_all</span><span class="op">(</span><span class="op">)</span></span>
-<span><span class="fu">devtools</span><span class="fu">::</span><span class="fu">test</span><span class="op">(</span><span class="op">)</span></span>
-<span><span class="fu">devtools</span><span class="fu">::</span><span class="fu">document</span><span class="op">(</span><span class="op">)</span></span>
-<span><span class="fu">devtools</span><span class="fu">::</span><span class="fu">check</span><span class="op">(</span><span class="op">)</span></span></code></pre></div>
+<p>Use R 4.1 or later and run these commands from the repository root. Install <code>devtools</code> with <code>install.packages("devtools")</code> if needed.</p>
+<div class="sourceCode" id="cb4"><pre class="downlit sourceCode r">
+<code class="sourceCode R"><span><span class="fu">devtools</span><span class="fu">::</span><span class="fu">install_deps</span><span class="op">(</span>dependencies <span class="op">=</span> <span class="cn">TRUE</span><span class="op">)</span></span>
+<span><span class="fu">devtools</span><span class="fu">::</span><span class="fu">load_all</span><span class="op">(</span><span class="op">)</span></span></code></pre></div>
 </div>
 <div class="section level2">
 <h2 id="questions">Questions<a class="anchor" aria-label="anchor" href="#questions"></a></h2>

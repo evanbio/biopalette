@@ -119,15 +119,11 @@
 <div class="sourceCode" id="cb1"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va"><a href="https://github.com/evanbio/biopalette" class="external-link">biopalette</a></span><span class="op">)</span></span>
 <span></span>
-<span><span class="fu"><a href="reference/get_palette.html">get_palette</a></span><span class="op">(</span><span class="st">"babel"</span>, n <span class="op">=</span> <span class="fl">5</span><span class="op">)</span></span>
-<span><span class="fu"><a href="reference/get_palette.html">get_palette</a></span><span class="op">(</span><span class="st">"three_body"</span><span class="op">)</span></span>
-<span><span class="fu"><a href="reference/get_palette.html">get_palette</a></span><span class="op">(</span><span class="st">"walter_white"</span>, type <span class="op">=</span> <span class="st">"diverging"</span><span class="op">)</span></span>
-<span></span>
-<span><span class="fu"><a href="reference/preview_palette.html">preview_palette</a></span><span class="op">(</span><span class="st">"gene_red"</span><span class="op">)</span></span>
-<span><span class="fu"><a href="reference/palette_gallery.html">palette_gallery</a></span><span class="op">(</span><span class="op">)</span></span>
+<span><span class="fu"><a href="reference/get_palette.html">get_palette</a></span><span class="op">(</span><span class="st">"walter_white2"</span>, n <span class="op">=</span> <span class="fl">4</span><span class="op">)</span></span>
+<span><span class="fu"><a href="reference/preview_palette.html">preview_palette</a></span><span class="op">(</span><span class="st">"bcell_atlas2"</span><span class="op">)</span></span>
 <span></span>
 <span><span class="co"># ggplot2 离散与连续尺度</span></span>
-<span><span class="fu"><a href="reference/scale_color_biopalette.html">scale_color_biopalette</a></span><span class="op">(</span><span class="st">"three_body"</span><span class="op">)</span></span>
+<span><span class="fu"><a href="reference/scale_color_biopalette.html">scale_color_biopalette</a></span><span class="op">(</span><span class="st">"walter_white2"</span><span class="op">)</span></span>
 <span><span class="fu"><a href="reference/scale_color_biopalette_gradient.html">scale_fill_biopalette_gradient</a></span><span class="op">(</span><span class="st">"mitonuclear_blue"</span><span class="op">)</span></span></code></pre></div>
 <hr></div>
 <div class="section level2">
@@ -141,174 +137,11 @@
 <p><strong>系统要求：</strong> R ≥ 4.1.0</p>
 <hr></div>
 <div class="section level2">
-<h2 id="配色列表">配色列表<a class="anchor" aria-label="anchor" href="#%E9%85%8D%E8%89%B2%E5%88%97%E8%A1%A8"></a></h2>
-<p>点击名称查看来源页：源图、色表，以及适合的使用场景。</p>
-<table class="table"><colgroup><col width="18%"><col width="18%"><col width="25%"><col width="18%"><col width="18%"></colgroup><thead><tr><th>名称</th>
-<th>类型</th>
-<th align="right">颜色数</th>
-<th>推荐用途</th>
-<th>来源</th>
-</tr></thead><tbody><tr><td><a href="https://github.com/evanbio/biopalette/tree/main/palettes/gene_red" class="external-link"><code>gene_red</code></a></td>
-<td>定性</td>
-<td align="right">2</td>
-<td>重点信号与深色或中性色的对比</td>
-<td>
-<em>风骚律师</em> — Gene Takavic 的红色外套</td>
-</tr><tr><td><a href="https://github.com/evanbio/biopalette/tree/main/palettes/walter_white" class="external-link"><code>walter_white</code></a></td>
-<td>发散</td>
-<td align="right">5</td>
-<td>围绕中性中心的有符号连续数值</td>
-<td>
-<em>绝命毒师</em> — 荒漠到天空</td>
-</tr><tr><td><a href="https://github.com/evanbio/biopalette/tree/main/palettes/walter_white2" class="external-link"><code>walter_white2</code></a></td>
-<td>定性</td>
-<td align="right">5</td>
-<td>不超过五个无序类别</td>
-<td>
-<em>绝命毒师</em> — 低饱和大地色调</td>
-</tr><tr><td><a href="https://github.com/evanbio/biopalette/tree/main/palettes/walter_white3" class="external-link"><code>walter_white3</code></a></td>
-<td>发散</td>
-<td align="right">5</td>
-<td>暖色调的有符号连续数值</td>
-<td>
-<em>绝命毒师</em> — 暖色对应版本</td>
-</tr><tr><td><a href="https://github.com/evanbio/biopalette/tree/main/palettes/babel" class="external-link"><code>babel</code></a></td>
-<td>定性</td>
-<td align="right">21</td>
-<td>需要标签或位置辅助的多类别图形</td>
-<td>泛癌骨髓细胞图谱（Cell, 2021）— 22 种细胞类型，21 种声音</td>
-</tr><tr><td><a href="https://github.com/evanbio/biopalette/tree/main/palettes/bcell_atlas" class="external-link"><code>bcell_atlas</code></a></td>
-<td>定性</td>
-<td align="right">7</td>
-<td>四到七个需要标签或位置辅助的类别</td>
-<td>泛癌 B 细胞图谱（Cell, 2024）— 图形摘要</td>
-</tr><tr><td><a href="https://github.com/evanbio/biopalette/tree/main/palettes/bcell_atlas2" class="external-link"><code>bcell_atlas2</code></a></td>
-<td>发散</td>
-<td align="right">5</td>
-<td>暖色与冷色生物学状态之间的有符号变化</td>
-<td>泛癌 B 细胞图谱（Cell, 2024）— IgA 到 IgG 的转变</td>
-</tr><tr><td><a href="https://github.com/evanbio/biopalette/tree/main/palettes/bcell_clusters" class="external-link"><code>bcell_clusters</code></a></td>
-<td>定性</td>
-<td align="right">20</td>
-<td>需要标签、位置或分面的多类别图形</td>
-<td>泛癌 B 细胞图谱（Cell, 2024）— Figure 1B cluster 图例</td>
-</tr><tr><td><a href="https://github.com/evanbio/biopalette/tree/main/palettes/three_body" class="external-link"><code>three_body</code></a></td>
-<td>定性</td>
-<td align="right">3</td>
-<td>三个群组、谱系或轨迹</td>
-<td>泛癌骨髓细胞图谱（Cell, 2021）— 三条树突状细胞分化轨迹</td>
-</tr><tr><td><a href="https://github.com/evanbio/biopalette/tree/main/palettes/mitonuclear_blue" class="external-link"><code>mitonuclear_blue</code></a></td>
-<td>渐进</td>
-<td align="right">6</td>
-<td>冷色调的低到高连续数值</td>
-<td>衰老中的线粒体—细胞核通信（TIBS, 2022）— 年轻状态蓝</td>
-</tr><tr><td><a href="https://github.com/evanbio/biopalette/tree/main/palettes/mitonuclear_orange" class="external-link"><code>mitonuclear_orange</code></a></td>
-<td>渐进</td>
-<td align="right">6</td>
-<td>暖色调的低到高连续数值</td>
-<td>衰老中的线粒体—细胞核通信（TIBS, 2022）— 衰老状态橙</td>
-</tr><tr><td><a href="https://github.com/evanbio/biopalette/tree/main/palettes/heat_light" class="external-link"><code>heat_light</code></a></td>
-<td>定性</td>
-<td align="right">2</td>
-<td>成对类别或实验条件</td>
-<td>键两性解离（Nature, 2024）— 热与光将自由基对转为离子对</td>
-</tr><tr><td><a href="https://github.com/evanbio/biopalette/tree/main/palettes/tam_pastel" class="external-link"><code>tam_pastel</code></a></td>
-<td>定性</td>
-<td align="right">6</td>
-<td>浅色背景上的四到六个类别</td>
-<td>泛癌骨髓细胞图谱（Cell, 2021）— 柔和的 TAM 状态色</td>
-</tr><tr><td><a href="https://github.com/evanbio/biopalette/tree/main/palettes/cancer_mosaic" class="external-link"><code>cancer_mosaic</code></a></td>
-<td>定性</td>
-<td align="right">15</td>
-<td>需要标签或位置辅助的十到十五个类别</td>
-<td>泛癌骨髓细胞图谱（Cell, 2021）— 癌种马赛克</td>
-</tr><tr><td><a href="https://github.com/evanbio/biopalette/tree/main/palettes/lactate_steps" class="external-link"><code>lactate_steps</code></a></td>
-<td>定性</td>
-<td align="right">5</td>
-<td>五个离散流程阶段或研究组别</td>
-<td>乳酸代谢与免疫治疗（JECCR, 2024）— 五个研究阶段</td>
-</tr><tr><td><a href="https://github.com/evanbio/biopalette/tree/main/palettes/fargo" class="external-link"><code>fargo</code></a></td>
-<td>定性</td>
-<td align="right">3</td>
-<td>带深色锚点和克制暖色强调的三组比较</td>
-<td>
-<em>冰血暴</em> — 海军蓝、旅馆招牌蓝绿与行李箱酒红</td>
-</tr><tr><td><a href="https://github.com/evanbio/biopalette/tree/main/palettes/immune_circuit" class="external-link"><code>immune_circuit</code></a></td>
-<td>定性</td>
-<td align="right">8</td>
-<td>四个大类及各自成对状态</td>
-<td>软骨肉瘤免疫电路图形摘要 — 成对红、蓝、绿、紫</td>
-</tr><tr><td><a href="https://github.com/evanbio/biopalette/tree/main/palettes/immune_circuit_red" class="external-link"><code>immune_circuit_red</code></a></td>
-<td>渐进</td>
-<td align="right">7</td>
-<td>肿瘤负荷、细胞毒性、风险或损伤递增</td>
-<td>软骨肉瘤免疫电路图形摘要 — 肿瘤珊瑚红</td>
-</tr><tr><td><a href="https://github.com/evanbio/biopalette/tree/main/palettes/immune_circuit_green" class="external-link"><code>immune_circuit_green</code></a></td>
-<td>渐进</td>
-<td align="right">7</td>
-<td>免疫活化、浸润或恢复程度递增</td>
-<td>软骨肉瘤免疫电路图形摘要 — T 细胞薄荷绿</td>
-</tr><tr><td><a href="https://github.com/evanbio/biopalette/tree/main/palettes/lipid_budding" class="external-link"><code>lipid_budding</code></a></td>
-<td>定性</td>
-<td align="right">4</td>
-<td>冷暖平衡的四组分类比较</td>
-<td>肝脏内质网脂滴出芽 — DGAT2、DGAT1、Seipin 与 FIT2</td>
-</tr><tr><td><a href="https://github.com/evanbio/biopalette/tree/main/palettes/lipid_budding_blue" class="external-link"><code>lipid_budding_blue</code></a></td>
-<td>渐进</td>
-<td align="right">5</td>
-<td>柔和钢蓝色的低到高连续数值</td>
-<td>肝脏内质网脂滴出芽 — DGAT2 蓝</td>
-</tr><tr><td><a href="https://github.com/evanbio/biopalette/tree/main/palettes/lipid_budding_rose" class="external-link"><code>lipid_budding_rose</code></a></td>
-<td>渐进</td>
-<td align="right">5</td>
-<td>灰调玫红色的低到高连续数值</td>
-<td>肝脏内质网脂滴出芽 — DGAT1 玫红</td>
-</tr><tr><td><a href="https://github.com/evanbio/biopalette/tree/main/palettes/lipid_budding_orange" class="external-link"><code>lipid_budding_orange</code></a></td>
-<td>渐进</td>
-<td align="right">5</td>
-<td>鲑橙色的低到高连续数值</td>
-<td>肝脏内质网脂滴出芽 — Seipin 橙</td>
-</tr><tr><td><a href="https://github.com/evanbio/biopalette/tree/main/palettes/lipid_budding_indigo" class="external-link"><code>lipid_budding_indigo</code></a></td>
-<td>渐进</td>
-<td align="right">5</td>
-<td>石板靛蓝色的低到高连续数值</td>
-<td>肝脏内质网脂滴出芽 — FIT2 靛蓝</td>
-</tr><tr><td><a href="https://github.com/evanbio/biopalette/tree/main/palettes/cytokine_sensors" class="external-link"><code>cytokine_sensors</code></a></td>
-<td>定性</td>
-<td align="right">7</td>
-<td>六类神经免疫结局与一个中性细胞因子锚点</td>
-<td>中枢神经系统的神经元细胞因子感知（Trends Immunology, 2026）</td>
-</tr><tr><td><a href="https://github.com/evanbio/biopalette/tree/main/palettes/clone_age" class="external-link"><code>clone_age</code></a></td>
-<td>发散</td>
-<td align="right">5</td>
-<td>围绕中点的年龄与状态变化</td>
-<td>克隆性造血 — 突变克隆黄至 HSC 紫</td>
-</tr><tr><td><a href="https://github.com/evanbio/biopalette/tree/main/palettes/clone_memory" class="external-link"><code>clone_memory</code></a></td>
-<td>发散</td>
-<td align="right">5</td>
-<td>刺激、恢复和克隆状态对比</td>
-<td>HSC 表观遗传记忆 — 活化紫至既有克隆青</td>
-</tr><tr><td><a href="https://github.com/evanbio/biopalette/tree/main/palettes/ppi_obligate" class="external-link"><code>ppi_obligate</code></a></td>
-<td>定性</td>
-<td align="right">4</td>
-<td>同一复合体或系统的四个成员</td>
-<td>专性蛋白互作 — 蓝紫、紫、绿与黄</td>
-</tr><tr><td><a href="https://github.com/evanbio/biopalette/tree/main/palettes/ppi_nonspecific" class="external-link"><code>ppi_nonspecific</code></a></td>
-<td>定性</td>
-<td align="right">2</td>
-<td>两个互作对象、条件或队列</td>
-<td>非特异性蛋白互作 — 紫与绿</td>
-</tr><tr><td><a href="https://github.com/evanbio/biopalette/tree/main/palettes/ppi_transient" class="external-link"><code>ppi_transient</code></a></td>
-<td>发散</td>
-<td align="right">5</td>
-<td>中心化互作分数与带符号效应</td>
-<td>瞬时蛋白互作 — 红经中点至蓝</td>
-</tr><tr><td><a href="https://github.com/evanbio/biopalette/tree/main/palettes/kinetochore" class="external-link"><code>kinetochore</code></a></td>
-<td>定性</td>
-<td align="right">5</td>
-<td>带一个暖色强调的五组比较</td>
-<td>David S. Goodsell 的水彩《Kinetochore》（2024）</td>
-</tr></tbody></table><hr></div>
+<h2 id="色板">色板<a class="anchor" aria-label="anchor" href="#%E8%89%B2%E6%9D%BF"></a></h2>
+<p><img src="reference/figures/palette-examples.png" width="680" alt="三种色板预览，定性 walter_white2、渐进 mitonuclear_blue、发散 bcell_atlas2"></p>
+<p><strong><a href="https://folio.evanzhou.org/tessera" class="external-link">在 Tessera 浏览全部色板</a></strong></p>
+<p>在 R 中，<code><a href="reference/list_palettes.html">list_palettes()</a></code> 可查看当前安装版本的色板，<code><a href="reference/palette_gallery.html">palette_gallery()</a></code> 可直接预览颜色。</p>
+<hr></div>
 <div class="section level2">
 <h2 id="从色板到图形">从色板到图形<a class="anchor" aria-label="anchor" href="#%E4%BB%8E%E8%89%B2%E6%9D%BF%E5%88%B0%E5%9B%BE%E5%BD%A2"></a></h2>
 <p><strong>biopalette</strong> 提供在 R 中获取和应用图像启发配色的接口。 <strong><a href="https://folio.evanzhou.org/tessera" class="external-link">Tessera</a></strong> 记录色板的来源图像、示例数据和可复现的 R 作图配方；<strong><a href="https://folio.evanzhou.org/apps/palette-lab" class="external-link">Palette Lab</a></strong> 固定数据和图形结构， 在多种图形场景中比较色板的实际表现。下面的总览和图形均来自 Palette Lab 的真实渲染；Tessera 链接提供对应的图形配方和数据背景。</p>
@@ -361,6 +194,10 @@
 <li>
 <code><a href="reference/rgb2hex.html">rgb2hex()</a></code> — RGB 转 HEX</li>
 </ul></details><hr></div>
+<div class="section level2">
+<h2 id="参与贡献">参与贡献<a class="anchor" aria-label="anchor" href="#%E5%8F%82%E4%B8%8E%E8%B4%A1%E7%8C%AE"></a></h2>
+<p>欢迎推荐色板、提交新色板，也欢迎报告问题或改进代码和文档。想推荐颜色可以先开一个 issue， 想直接提交色板可以按指南生成 JSON 和预览，再提交 PR。 <a href="https://github.com/evanbio/biopalette/blob/main/CONTRIBUTING.md" class="external-link">贡献指南</a></p>
+</div>
 <div class="section level2">
 <h2 id="开源协议">开源协议<a class="anchor" aria-label="anchor" href="#%E5%BC%80%E6%BA%90%E5%8D%8F%E8%AE%AE"></a></h2>
 <p>MIT License © 2025–2026 <a href="mailto:evanzhou.bio@gmail.com">Yibin Zhou</a></p>
