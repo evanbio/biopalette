@@ -207,6 +207,12 @@ R 作图配方；**[Palette Lab](https://folio.evanzhou.org/apps/palette-lab)** 
 
 ---
 
+## 参与贡献
+
+欢迎推荐色板、提交新色板，也欢迎报告问题或改进代码和文档。想推荐颜色可以先开一个 issue，
+想直接提交色板可以按指南生成 JSON 和预览，再提交 PR。
+[贡献指南](https://github.com/evanbio/biopalette/blob/main/CONTRIBUTING.md)
+
 ## 开源协议
 
 MIT License © 2025–2026 [Yibin Zhou](mailto:evanzhou.bio@gmail.com)

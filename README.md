@@ -213,6 +213,12 @@ the corresponding palette comparisons in Palette Lab.
 
 ---
 
+## Contributing
+
+Suggest a palette, submit a new one, or help improve the package. The
+contribution guide covers both palette proposals and code changes.
+[Contribution guide](https://github.com/evanbio/biopalette/blob/main/CONTRIBUTING.md)
+
 ## License
 
 MIT License © 2025–2026 [Yibin Zhou](mailto:evanzhou.bio@gmail.com)

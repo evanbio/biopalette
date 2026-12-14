@@ -210,10 +210,7 @@ specified.
 
 ## Propose a palette
 
-New palettes enter the public collection through review. A proposal should
-include the source image, source attribution, palette JSON, preview, intended
-type, use cases, and known limitations—not only an attractive vector of HEX
-values.
-
-See the [contribution guide](https://github.com/evanbio/biopalette/blob/main/CONTRIBUTING.md)
-before opening a pull request.
+To suggest a palette, open a GitHub issue with a proposed name, ordered HEX
+colors, and an intended use. To submit a palette directly, follow the guide to
+generate the JSON and preview, verify the colors, and open a pull request.
+[Contribution guide](https://github.com/evanbio/biopalette/blob/main/CONTRIBUTING.md)
