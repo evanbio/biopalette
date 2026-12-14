@@ -36,15 +36,11 @@
 ```r
 library(biopalette)
 
-get_palette("babel", n = 5)
-get_palette("three_body")
-get_palette("walter_white", type = "diverging")
-
-preview_palette("gene_red")
-palette_gallery()
+get_palette("walter_white2", n = 4)
+preview_palette("bcell_atlas2")
 
 # ggplot2 离散与连续尺度
-scale_color_biopalette("three_body")
+scale_color_biopalette("walter_white2")
 scale_fill_biopalette_gradient("mitonuclear_blue")
 ```
 
@@ -64,43 +60,14 @@ remotes::install_github("evanbio/biopalette")
 
 ---
 
-## 配色列表
+## 色板
 
-点击名称查看来源页：源图、色表，以及适合的使用场景。
+<img src="man/figures/palette-examples.png" width="680"
+     alt="三种色板预览，定性 walter_white2、渐进 mitonuclear_blue、发散 bcell_atlas2" />
 
-| 名称 | 类型 | 颜色数 | 推荐用途 | 来源 |
-|---|---|---:|---|---|
-| [`gene_red`](https://github.com/evanbio/biopalette/tree/main/palettes/gene_red) | 定性 | 2 | 重点信号与深色或中性色的对比 | *风骚律师* — Gene Takavic 的红色外套 |
-| [`walter_white`](https://github.com/evanbio/biopalette/tree/main/palettes/walter_white) | 发散 | 5 | 围绕中性中心的有符号连续数值 | *绝命毒师* — 荒漠到天空 |
-| [`walter_white2`](https://github.com/evanbio/biopalette/tree/main/palettes/walter_white2) | 定性 | 5 | 不超过五个无序类别 | *绝命毒师* — 低饱和大地色调 |
-| [`walter_white3`](https://github.com/evanbio/biopalette/tree/main/palettes/walter_white3) | 发散 | 5 | 暖色调的有符号连续数值 | *绝命毒师* — 暖色对应版本 |
-| [`babel`](https://github.com/evanbio/biopalette/tree/main/palettes/babel) | 定性 | 21 | 需要标签或位置辅助的多类别图形 | 泛癌骨髓细胞图谱（Cell, 2021）— 22 种细胞类型，21 种声音 |
-| [`bcell_atlas`](https://github.com/evanbio/biopalette/tree/main/palettes/bcell_atlas) | 定性 | 7 | 四到七个需要标签或位置辅助的类别 | 泛癌 B 细胞图谱（Cell, 2024）— 图形摘要 |
-| [`bcell_atlas2`](https://github.com/evanbio/biopalette/tree/main/palettes/bcell_atlas2) | 发散 | 5 | 暖色与冷色生物学状态之间的有符号变化 | 泛癌 B 细胞图谱（Cell, 2024）— IgA 到 IgG 的转变 |
-| [`bcell_clusters`](https://github.com/evanbio/biopalette/tree/main/palettes/bcell_clusters) | 定性 | 20 | 需要标签、位置或分面的多类别图形 | 泛癌 B 细胞图谱（Cell, 2024）— Figure 1B cluster 图例 |
-| [`three_body`](https://github.com/evanbio/biopalette/tree/main/palettes/three_body) | 定性 | 3 | 三个群组、谱系或轨迹 | 泛癌骨髓细胞图谱（Cell, 2021）— 三条树突状细胞分化轨迹 |
-| [`mitonuclear_blue`](https://github.com/evanbio/biopalette/tree/main/palettes/mitonuclear_blue) | 渐进 | 6 | 冷色调的低到高连续数值 | 衰老中的线粒体—细胞核通信（TIBS, 2022）— 年轻状态蓝 |
-| [`mitonuclear_orange`](https://github.com/evanbio/biopalette/tree/main/palettes/mitonuclear_orange) | 渐进 | 6 | 暖色调的低到高连续数值 | 衰老中的线粒体—细胞核通信（TIBS, 2022）— 衰老状态橙 |
-| [`heat_light`](https://github.com/evanbio/biopalette/tree/main/palettes/heat_light) | 定性 | 2 | 成对类别或实验条件 | 键两性解离（Nature, 2024）— 热与光将自由基对转为离子对 |
-| [`tam_pastel`](https://github.com/evanbio/biopalette/tree/main/palettes/tam_pastel) | 定性 | 6 | 浅色背景上的四到六个类别 | 泛癌骨髓细胞图谱（Cell, 2021）— 柔和的 TAM 状态色 |
-| [`cancer_mosaic`](https://github.com/evanbio/biopalette/tree/main/palettes/cancer_mosaic) | 定性 | 15 | 需要标签或位置辅助的十到十五个类别 | 泛癌骨髓细胞图谱（Cell, 2021）— 癌种马赛克 |
-| [`lactate_steps`](https://github.com/evanbio/biopalette/tree/main/palettes/lactate_steps) | 定性 | 5 | 五个离散流程阶段或研究组别 | 乳酸代谢与免疫治疗（JECCR, 2024）— 五个研究阶段 |
-| [`fargo`](https://github.com/evanbio/biopalette/tree/main/palettes/fargo) | 定性 | 3 | 带深色锚点和克制暖色强调的三组比较 | *冰血暴* — 海军蓝、旅馆招牌蓝绿与行李箱酒红 |
-| [`immune_circuit`](https://github.com/evanbio/biopalette/tree/main/palettes/immune_circuit) | 定性 | 8 | 四个大类及各自成对状态 | 软骨肉瘤免疫电路图形摘要 — 成对红、蓝、绿、紫 |
-| [`immune_circuit_red`](https://github.com/evanbio/biopalette/tree/main/palettes/immune_circuit_red) | 渐进 | 7 | 肿瘤负荷、细胞毒性、风险或损伤递增 | 软骨肉瘤免疫电路图形摘要 — 肿瘤珊瑚红 |
-| [`immune_circuit_green`](https://github.com/evanbio/biopalette/tree/main/palettes/immune_circuit_green) | 渐进 | 7 | 免疫活化、浸润或恢复程度递增 | 软骨肉瘤免疫电路图形摘要 — T 细胞薄荷绿 |
-| [`lipid_budding`](https://github.com/evanbio/biopalette/tree/main/palettes/lipid_budding) | 定性 | 4 | 冷暖平衡的四组分类比较 | 肝脏内质网脂滴出芽 — DGAT2、DGAT1、Seipin 与 FIT2 |
-| [`lipid_budding_blue`](https://github.com/evanbio/biopalette/tree/main/palettes/lipid_budding_blue) | 渐进 | 5 | 柔和钢蓝色的低到高连续数值 | 肝脏内质网脂滴出芽 — DGAT2 蓝 |
-| [`lipid_budding_rose`](https://github.com/evanbio/biopalette/tree/main/palettes/lipid_budding_rose) | 渐进 | 5 | 灰调玫红色的低到高连续数值 | 肝脏内质网脂滴出芽 — DGAT1 玫红 |
-| [`lipid_budding_orange`](https://github.com/evanbio/biopalette/tree/main/palettes/lipid_budding_orange) | 渐进 | 5 | 鲑橙色的低到高连续数值 | 肝脏内质网脂滴出芽 — Seipin 橙 |
-| [`lipid_budding_indigo`](https://github.com/evanbio/biopalette/tree/main/palettes/lipid_budding_indigo) | 渐进 | 5 | 石板靛蓝色的低到高连续数值 | 肝脏内质网脂滴出芽 — FIT2 靛蓝 |
-| [`cytokine_sensors`](https://github.com/evanbio/biopalette/tree/main/palettes/cytokine_sensors) | 定性 | 7 | 六类神经免疫结局与一个中性细胞因子锚点 | 中枢神经系统的神经元细胞因子感知（Trends Immunology, 2026） |
-| [`clone_age`](https://github.com/evanbio/biopalette/tree/main/palettes/clone_age) | 发散 | 5 | 围绕中点的年龄与状态变化 | 克隆性造血 — 突变克隆黄至 HSC 紫 |
-| [`clone_memory`](https://github.com/evanbio/biopalette/tree/main/palettes/clone_memory) | 发散 | 5 | 刺激、恢复和克隆状态对比 | HSC 表观遗传记忆 — 活化紫至既有克隆青 |
-| [`ppi_obligate`](https://github.com/evanbio/biopalette/tree/main/palettes/ppi_obligate) | 定性 | 4 | 同一复合体或系统的四个成员 | 专性蛋白互作 — 蓝紫、紫、绿与黄 |
-| [`ppi_nonspecific`](https://github.com/evanbio/biopalette/tree/main/palettes/ppi_nonspecific) | 定性 | 2 | 两个互作对象、条件或队列 | 非特异性蛋白互作 — 紫与绿 |
-| [`ppi_transient`](https://github.com/evanbio/biopalette/tree/main/palettes/ppi_transient) | 发散 | 5 | 中心化互作分数与带符号效应 | 瞬时蛋白互作 — 红经中点至蓝 |
-| [`kinetochore`](https://github.com/evanbio/biopalette/tree/main/palettes/kinetochore) | 定性 | 5 | 带一个暖色强调的五组比较 | David S. Goodsell 的水彩《Kinetochore》（2024） |
+**[在 Tessera 浏览全部色板](https://folio.evanzhou.org/tessera)**
+
+在 R 中，`list_palettes()` 可查看当前安装版本的色板，`palette_gallery()` 可直接预览颜色。
 
 ---
 
